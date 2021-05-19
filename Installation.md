@@ -5,4 +5,4 @@
 
 ---
 *The app does not need any installation. Simply run the `exe` file to start it.  
-The app does not manipulate any data in your computer except the folder the app is located in.*
+The app does not modify any data in your computer except the folder the app is located in.*
